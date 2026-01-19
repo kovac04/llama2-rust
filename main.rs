@@ -17,6 +17,7 @@ fn main() {
 
 
 // model data
+#[derive(Clone)]
 struct ModelArgs {
     dim: usize,
     n_layers: usize,
@@ -65,17 +66,10 @@ impl Transformer {
             .map(|_| EncoderBlock::new(&args))
             .collect();
 
-
-
-
-
         Self {args, layers}
 
 
     }
-
-
-
     pub fn forward(&mut self, start_pos: i32) {
         
     }
@@ -92,13 +86,8 @@ impl RMSNorm {
 
     pub fn forward(&self, x: &[f32], out: &mut [f32]) {
         let size: usize = x.len();
-        let mut sum_squares: f32 = 0.0;
 
-        // for loop? best way to iterate? Maybe can use some map function to square and add each element in x[i]
-        // for i in 0..size {
-        //     sum_squares += x[i] * x[i] 
-        // }
-        sum_squares.iter().map(|v| v*v).sum(); // square
+        let mut sum_squares: f32 = x.iter().map(|v| v*v).sum(); // square
         sum_squares /= size as f32; // mean
         sum_squares += self.eps;
         sum_squares = 1.0 / sum_squares.sqrt(); // root... root mean square
@@ -117,24 +106,7 @@ struct EncoderBlock {
 
 impl EncoderBlock {
     pub fn new(args: &ModelArgs) -> Self {
-        return Self { args: args };
-    }
-}
-
-fn rmsnorm(out: &mut [f32], x: &[f32], weight: &[f32]) {
-    let size: usize = x.len();
-    let mut sum_squares: f32 = 0.0;
-
-    // for loop? best way to iterate? Maybe can use some map function to square and add each element in x[j]
-    for i in 0..size {
-        sum_squares += x[i] * x[i] 
-    }
-    sum_squares /= size as f32;
-    sum_squares += 1e-5;
-    sum_squares = 1.0 / sum_squares.sqrt();
-
-    for i in 0..size {
-        out[i] = weight[i] * (sum_squares * x[i])
+        return Self { args: args.clone() };
     }
 }
 
