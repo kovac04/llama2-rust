@@ -1,0 +1,1899 @@
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+   0.273459791s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="arc1"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "arc1", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/19_smart_pointers/arc1.rs", Edition2024) }
+   0.273659500s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="arc1"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-2237b6d7d8b71fda/test-bin-arc1`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.289457541s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="arc1"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: false }/TargetInner { name: "arc1", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/19_smart_pointers/arc1.rs", Edition2024) }
+   0.289465791s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="arc1"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-beb19578a11874c5/bin-arc1`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.291093125s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="as_ref_mut"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "as_ref_mut", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/23_conversions/as_ref_mut.rs", Edition2024) }
+   0.291097333s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="as_ref_mut"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-4d01d6ffc35f49bf/test-bin-as_ref_mut`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.291475958s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="as_ref_mut"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: false }/TargetInner { name: "as_ref_mut", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/23_conversions/as_ref_mut.rs", Edition2024) }
+   0.291480250s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="as_ref_mut"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-e2ff6a5256d2b41b/bin-as_ref_mut`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.292758458s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="box1"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "box1", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/19_smart_pointers/box1.rs", Edition2024) }
+   0.292761750s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="box1"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-ecb97e37530f3b3b/test-bin-box1`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.293185791s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="box1"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: false }/TargetInner { name: "box1", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/19_smart_pointers/box1.rs", Edition2024) }
+   0.293188875s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="box1"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-0669ac2d72b0aa77/bin-box1`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.305373416s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="cow1"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "cow1", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/19_smart_pointers/cow1.rs", Edition2024) }
+   0.305385833s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="cow1"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-5b636bcf28b1e341/test-bin-cow1`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.315545541s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="errors1"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "errors1", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/13_error_handling/errors1.rs", Edition2024) }
+   0.315555500s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="errors1"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-21abeadef8e5c15c/test-bin-errors1`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.317759500s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="errors2"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "errors2", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/13_error_handling/errors2.rs", Edition2024) }
+   0.317770291s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="errors2"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-ebd89f12f39afc36/test-bin-errors2`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.318038125s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="errors2"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: false }/TargetInner { name: "errors2", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/13_error_handling/errors2.rs", Edition2024) }
+   0.318042208s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="errors2"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-2fb2fb839765cdbf/bin-errors2`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.319913291s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="errors3"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "errors3", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/13_error_handling/errors3.rs", Edition2024) }
+   0.319916916s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="errors3"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-b3b04415410ce96e/test-bin-errors3`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.320119166s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="errors3"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: false }/TargetInner { name: "errors3", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/13_error_handling/errors3.rs", Edition2024) }
+   0.320121916s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="errors3"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-5e05d0777c49fcee/bin-errors3`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.323936875s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="errors5"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "errors5", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/13_error_handling/errors5.rs", Edition2024) }
+   0.323946458s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="errors5"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-8aa5f1d25077b8ed/test-bin-errors5`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.324300166s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="errors5"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: false }/TargetInner { name: "errors5", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/13_error_handling/errors5.rs", Edition2024) }
+   0.324303333s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="errors5"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-b8db7ba924f9c728/bin-errors5`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.328387416s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="from_into"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "from_into", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/23_conversions/from_into.rs", Edition2024) }
+   0.328396416s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="from_into"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-fced24f0b02645b7/test-bin-from_into`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.328592125s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="from_into"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: false }/TargetInner { name: "from_into", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/23_conversions/from_into.rs", Edition2024) }
+   0.328595875s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="from_into"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-7f02d40553660e8b/bin-from_into`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.330069833s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="from_str"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "from_str", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/23_conversions/from_str.rs", Edition2024) }
+   0.330076041s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="from_str"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-c0b7e73f6e265035/test-bin-from_str`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.330642000s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="from_str"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: false }/TargetInner { name: "from_str", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/23_conversions/from_str.rs", Edition2024) }
+   0.330645458s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="from_str"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-ec35cb4f3fe26d53/bin-from_str`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.346437041s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="generics1"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "generics1", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/14_generics/generics1.rs", Edition2024) }
+   0.346448541s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="generics1"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-bbefd7e50f6d6ab9/test-bin-generics1`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.346830625s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="generics1"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: false }/TargetInner { name: "generics1", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/14_generics/generics1.rs", Edition2024) }
+   0.346834833s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="generics1"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-8b60b344e699d80e/bin-generics1`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.349177791s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="generics2"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "generics2", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/14_generics/generics2.rs", Edition2024) }
+   0.349181791s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="generics2"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-ac59400d4836c2a1/test-bin-generics2`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.351816416s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="hashmaps1"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "hashmaps1", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/11_hashmaps/hashmaps1.rs", Edition2024) }
+   0.351823916s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="hashmaps1"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-ef79a65c9153541a/test-bin-hashmaps1`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.352102250s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="hashmaps1"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: false }/TargetInner { name: "hashmaps1", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/11_hashmaps/hashmaps1.rs", Edition2024) }
+   0.352118958s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="hashmaps1"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-b68268ae18805135/bin-hashmaps1`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.373050958s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="iterators1"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "iterators1", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/18_iterators/iterators1.rs", Edition2024) }
+   0.373062708s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="iterators1"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-ad1d277ca4123272/test-bin-iterators1`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.375240083s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="iterators2"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "iterators2", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/18_iterators/iterators2.rs", Edition2024) }
+   0.375245666s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="iterators2"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-31072185730e6fa4/test-bin-iterators2`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.375471125s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="iterators2"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: false }/TargetInner { name: "iterators2", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/18_iterators/iterators2.rs", Edition2024) }
+   0.375475125s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="iterators2"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-3c0eddb29b48ac9a/bin-iterators2`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.377280750s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="iterators3"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "iterators3", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/18_iterators/iterators3.rs", Edition2024) }
+   0.377285166s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="iterators3"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-d4d92c8a31fce455/test-bin-iterators3`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.379299875s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="iterators4"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "iterators4", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/18_iterators/iterators4.rs", Edition2024) }
+   0.379305708s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="iterators4"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-56ea95dfd5f8d831/test-bin-iterators4`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.379574875s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="iterators4"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: false }/TargetInner { name: "iterators4", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/18_iterators/iterators4.rs", Edition2024) }
+   0.379578666s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="iterators4"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-590909c5862e1623/bin-iterators4`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.380872291s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="iterators5"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "iterators5", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/18_iterators/iterators5.rs", Edition2024) }
+   0.380875625s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="iterators5"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-fd4affe39204bb70/test-bin-iterators5`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.381099666s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="iterators5"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: false }/TargetInner { name: "iterators5", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/18_iterators/iterators5.rs", Edition2024) }
+   0.381102666s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="iterators5"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-c1f72d8887fa4d6c/bin-iterators5`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.382628833s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="lifetimes1"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "lifetimes1", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/16_lifetimes/lifetimes1.rs", Edition2024) }
+   0.382632291s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="lifetimes1"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-15faec480fc71328/test-bin-lifetimes1`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.382844166s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="lifetimes1"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: false }/TargetInner { name: "lifetimes1", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/16_lifetimes/lifetimes1.rs", Edition2024) }
+   0.382847125s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="lifetimes1"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-b408833527131fe9/bin-lifetimes1`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.383967625s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="lifetimes2"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "lifetimes2", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/16_lifetimes/lifetimes2.rs", Edition2024) }
+   0.383970458s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="lifetimes2"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-d8e29f19068dad66/test-bin-lifetimes2`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.384262791s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="lifetimes2"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: false }/TargetInner { name: "lifetimes2", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/16_lifetimes/lifetimes2.rs", Edition2024) }
+   0.384265583s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="lifetimes2"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-7e065a594cf77439/bin-lifetimes2`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.384919916s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="lifetimes3"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "lifetimes3", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/16_lifetimes/lifetimes3.rs", Edition2024) }
+   0.384924791s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="lifetimes3"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-6810a38873b7c4eb/test-bin-lifetimes3`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.385376250s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="lifetimes3"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: false }/TargetInner { name: "lifetimes3", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/16_lifetimes/lifetimes3.rs", Edition2024) }
+   0.385380041s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="lifetimes3"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-e76dd091fce55a65/bin-lifetimes3`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.386993916s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="macros1"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "macros1", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/21_macros/macros1.rs", Edition2024) }
+   0.386998916s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="macros1"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-2e9f74bcc9f48ddf/test-bin-macros1`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.387169041s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="macros1"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: false }/TargetInner { name: "macros1", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/21_macros/macros1.rs", Edition2024) }
+   0.387173166s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="macros1"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-7b1a3d01f6239ead/bin-macros1`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.389153416s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="macros2"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "macros2", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/21_macros/macros2.rs", Edition2024) }
+   0.389159833s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="macros2"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-7ad75ea44ee44cb4/test-bin-macros2`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.389316625s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="macros2"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: false }/TargetInner { name: "macros2", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/21_macros/macros2.rs", Edition2024) }
+   0.389320583s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="macros2"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-b0c4243de3f165d6/bin-macros2`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.390130458s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="macros3"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "macros3", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/21_macros/macros3.rs", Edition2024) }
+   0.390135083s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="macros3"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-c7a55772ea84b799/test-bin-macros3`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.390801083s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="macros3"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: false }/TargetInner { name: "macros3", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/21_macros/macros3.rs", Edition2024) }
+   0.390805250s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="macros3"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-0bc54fe7e94bb235/bin-macros3`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.392628333s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="macros4"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "macros4", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/21_macros/macros4.rs", Edition2024) }
+   0.392632291s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="macros4"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-64f7a496147e4a48/test-bin-macros4`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.392770000s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="macros4"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: false }/TargetInner { name: "macros4", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/21_macros/macros4.rs", Edition2024) }
+   0.392773458s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="macros4"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-a40f60698545f956/bin-macros4`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.399171291s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="modules3"}: cargo::core::compiler::fingerprint: stale: changed "/Users/kovac/code/rustlings/exercises/10_modules/modules3.rs"
+   0.399176500s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="modules3"}: cargo::core::compiler::fingerprint:           (vs) "/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-8eb53524e8878053/dep-test-bin-modules3"
+   0.399177833s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="modules3"}: cargo::core::compiler::fingerprint:                FileTime { seconds: 1773974849, nanos: 546101066 } < FileTime { seconds: 1773975267, nanos: 696358070 }
+   0.399415875s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="modules3"}: cargo::core::compiler::fingerprint: fingerprint dirty for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "modules3", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/10_modules/modules3.rs", Edition2024) }
+   0.399421041s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="modules3"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleItem(ChangedFile { reference: "/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-8eb53524e8878053/dep-test-bin-modules3", reference_mtime: FileTime { seconds: 1773974849, nanos: 546101066 }, stale: "/Users/kovac/code/rustlings/exercises/10_modules/modules3.rs", stale_mtime: FileTime { seconds: 1773975267, nanos: 696358070 } }))
+   0.399924416s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="modules3"}: cargo::core::compiler::fingerprint: stale: changed "/Users/kovac/code/rustlings/exercises/10_modules/modules3.rs"
+   0.399927291s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="modules3"}: cargo::core::compiler::fingerprint:           (vs) "/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-5d8b385365dfb17c/dep-bin-modules3"
+   0.399928625s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="modules3"}: cargo::core::compiler::fingerprint:                FileTime { seconds: 1773974849, nanos: 834307612 } < FileTime { seconds: 1773975267, nanos: 696358070 }
+   0.400517500s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="modules3"}: cargo::core::compiler::fingerprint: fingerprint dirty for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: false }/TargetInner { name: "modules3", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/10_modules/modules3.rs", Edition2024) }
+   0.400521833s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="modules3"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleItem(ChangedFile { reference: "/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-5d8b385365dfb17c/dep-bin-modules3", reference_mtime: FileTime { seconds: 1773974849, nanos: 834307612 }, stale: "/Users/kovac/code/rustlings/exercises/10_modules/modules3.rs", stale_mtime: FileTime { seconds: 1773975267, nanos: 696358070 } }))
+   0.400893458s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="modules3_sol"}: cargo::core::compiler::fingerprint: stale: changed "/Users/kovac/code/rustlings/solutions/10_modules/modules3.rs"
+   0.400895875s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="modules3_sol"}: cargo::core::compiler::fingerprint:           (vs) "/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-3cf6f23bff611975/dep-test-bin-modules3_sol"
+   0.400897625s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="modules3_sol"}: cargo::core::compiler::fingerprint:                FileTime { seconds: 1771007878, nanos: 348530971 } < FileTime { seconds: 1773974851, nanos: 809867628 }
+   0.401608250s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="modules3_sol"}: cargo::core::compiler::fingerprint: fingerprint dirty for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "modules3_sol", doc: true, ..: with_path("/Users/kovac/code/rustlings/solutions/10_modules/modules3.rs", Edition2024) }
+   0.401612375s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="modules3_sol"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleItem(ChangedFile { reference: "/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-3cf6f23bff611975/dep-test-bin-modules3_sol", reference_mtime: FileTime { seconds: 1771007878, nanos: 348530971 }, stale: "/Users/kovac/code/rustlings/solutions/10_modules/modules3.rs", stale_mtime: FileTime { seconds: 1773974851, nanos: 809867628 } }))
+   0.401997541s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="modules3_sol"}: cargo::core::compiler::fingerprint: stale: changed "/Users/kovac/code/rustlings/solutions/10_modules/modules3.rs"
+   0.401999833s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="modules3_sol"}: cargo::core::compiler::fingerprint:           (vs) "/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-d46d1a731c9a9740/dep-bin-modules3_sol"
+   0.402001291s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="modules3_sol"}: cargo::core::compiler::fingerprint:                FileTime { seconds: 1771007879, nanos: 583209731 } < FileTime { seconds: 1773974851, nanos: 809867628 }
+   0.402623166s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="modules3_sol"}: cargo::core::compiler::fingerprint: fingerprint dirty for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: false }/TargetInner { name: "modules3_sol", doc: true, ..: with_path("/Users/kovac/code/rustlings/solutions/10_modules/modules3.rs", Edition2024) }
+   0.402626958s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="modules3_sol"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleItem(ChangedFile { reference: "/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-d46d1a731c9a9740/dep-bin-modules3_sol", reference_mtime: FileTime { seconds: 1771007879, nanos: 583209731 }, stale: "/Users/kovac/code/rustlings/solutions/10_modules/modules3.rs", stale_mtime: FileTime { seconds: 1773974851, nanos: 809867628 } }))
+   0.415372958s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="options1"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "options1", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/12_options/options1.rs", Edition2024) }
+   0.415386125s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="options1"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-769f1ac9e54add5e/test-bin-options1`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.415833750s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="options1"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: false }/TargetInner { name: "options1", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/12_options/options1.rs", Edition2024) }
+   0.415842041s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="options1"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-e7b8e1991cd75dcf/bin-options1`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.417145291s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="options2"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "options2", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/12_options/options2.rs", Edition2024) }
+   0.417149583s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="options2"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-a1157fa3ed8f6b02/test-bin-options2`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.417298000s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="options2"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: false }/TargetInner { name: "options2", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/12_options/options2.rs", Edition2024) }
+   0.417301750s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="options2"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-fd3f184f898a9c10/bin-options2`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.419027291s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="options3"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "options3", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/12_options/options3.rs", Edition2024) }
+   0.419031166s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="options3"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-e1b4076416180416/test-bin-options3`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.419169750s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="options3"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: false }/TargetInner { name: "options3", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/12_options/options3.rs", Edition2024) }
+   0.419173375s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="options3"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-5c546713a2791b5e/bin-options3`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.443692000s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="quiz2"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "quiz2", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/quizzes/quiz2.rs", Edition2024) }
+   0.443706458s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="quiz2"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-5dff62f022e2b60d/test-bin-quiz2`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.446268500s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="quiz3"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "quiz3", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/quizzes/quiz3.rs", Edition2024) }
+   0.446275916s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="quiz3"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-5236999d7f7c0f61/test-bin-quiz3`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.469460875s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="tests1"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "tests1", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/17_tests/tests1.rs", Edition2024) }
+   0.469474666s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="tests1"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-461bf17c70b68397/test-bin-tests1`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.472065750s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="tests2"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "tests2", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/17_tests/tests2.rs", Edition2024) }
+   0.472072541s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="tests2"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-d665a52b62250f32/test-bin-tests2`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.473988458s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="tests3"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "tests3", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/17_tests/tests3.rs", Edition2024) }
+   0.473996833s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="tests3"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-5c7a7c165fcb8020/test-bin-tests3`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.475549625s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="threads1"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "threads1", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/20_threads/threads1.rs", Edition2024) }
+   0.475554291s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="threads1"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-bbca5028e021f9d9/test-bin-threads1`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.475697000s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="threads1"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: false }/TargetInner { name: "threads1", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/20_threads/threads1.rs", Edition2024) }
+   0.475701041s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="threads1"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-52e37f1323a4679e/bin-threads1`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.476203583s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="threads2"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "threads2", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/20_threads/threads2.rs", Edition2024) }
+   0.476207333s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="threads2"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-17b1421a4b257168/test-bin-threads2`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.476346083s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="threads2"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: false }/TargetInner { name: "threads2", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/20_threads/threads2.rs", Edition2024) }
+   0.476349666s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="threads2"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-68672f12261c1ed1/bin-threads2`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.477166083s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="threads3"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "threads3", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/20_threads/threads3.rs", Edition2024) }
+   0.477169625s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="threads3"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-6414e55e5c9b86a8/test-bin-threads3`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.477918541s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="threads3"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: false }/TargetInner { name: "threads3", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/20_threads/threads3.rs", Edition2024) }
+   0.477923375s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="threads3"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-720a0cde10521644/bin-threads3`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.479681666s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="traits1"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "traits1", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/15_traits/traits1.rs", Edition2024) }
+   0.479687375s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="traits1"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-9fc9f5bfc43e5417/test-bin-traits1`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.479853125s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="traits1"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: false }/TargetInner { name: "traits1", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/15_traits/traits1.rs", Edition2024) }
+   0.479856875s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="traits1"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-31e51fcc2d150501/bin-traits1`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.481048750s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="traits2"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "traits2", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/15_traits/traits2.rs", Edition2024) }
+   0.481052500s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="traits2"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-6d609141b5946b2b/test-bin-traits2`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.483837833s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="traits3"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "traits3", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/15_traits/traits3.rs", Edition2024) }
+   0.483841791s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="traits3"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-55d49635aaf4c60d/test-bin-traits3`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.484145333s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="traits3"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: false }/TargetInner { name: "traits3", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/15_traits/traits3.rs", Edition2024) }
+   0.484148166s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="traits3"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-444bf94689cd2e3d/bin-traits3`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.485033125s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="traits4"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "traits4", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/15_traits/traits4.rs", Edition2024) }
+   0.485035916s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="traits4"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-50e3b4c023bb7282/test-bin-traits4`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.485787791s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="traits4"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: false }/TargetInner { name: "traits4", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/15_traits/traits4.rs", Edition2024) }
+   0.485792375s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="traits4"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-3a80b9003a740788/bin-traits4`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.486543791s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="traits5"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "traits5", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/15_traits/traits5.rs", Edition2024) }
+   0.486546625s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="traits5"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-3c2b7e69695dddac/test-bin-traits5`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.486677250s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="traits5"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: false }/TargetInner { name: "traits5", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/15_traits/traits5.rs", Edition2024) }
+   0.486679750s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="traits5"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-e5d5b7d02dfe33ae/bin-traits5`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.488455208s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="try_from_into"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "try_from_into", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/23_conversions/try_from_into.rs", Edition2024) }
+   0.488460750s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="try_from_into"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-edab5d96e03ae4d9/test-bin-try_from_into`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.488701250s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="try_from_into"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: false }/TargetInner { name: "try_from_into", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/23_conversions/try_from_into.rs", Edition2024) }
+   0.488704166s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="try_from_into"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-8bfc1c9c346e7e98/bin-try_from_into`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.490223375s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="using_as"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: true }/TargetInner { name: "using_as", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/23_conversions/using_as.rs", Edition2024) }
+   0.490226333s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="using_as"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-f535a8fe800624e5/test-bin-using_as`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.490356750s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="using_as"}: cargo::core::compiler::fingerprint: fingerprint error for exercises v0.0.0 (/Users/kovac/code/rustlings)/Check { test: false }/TargetInner { name: "using_as", doc: true, ..: with_path("/Users/kovac/code/rustlings/exercises/23_conversions/using_as.rs", Edition2024) }
+   0.490359500s  INFO prepare_target{force=false package_id=exercises v0.0.0 (/Users/kovac/code/rustlings) target="using_as"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kovac/code/rustlings/target/debug/.fingerprint/exercises-297aa3bd6e671c66/bin-using_as`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+    Checking exercises v0.0.0 (/Users/kovac/code/rustlings)
+error: could not compile `exercises` (bin "arc1") due to 2 previous errors
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `exercises` (bin "iterators2") due to 2 previous errors; 1 warning emitted
+error: could not compile `exercises` (bin "tests1" test) due to 2 previous errors
+error: could not compile `exercises` (bin "traits4" test) due to 5 previous errors
+error: could not compile `exercises` (bin "errors2" test) due to 1 previous error
+error: could not compile `exercises` (bin "threads2") due to 1 previous error; 1 warning emitted
+error: could not compile `exercises` (bin "errors5") due to 3 previous errors
+error: could not compile `exercises` (bin "generics2" test) due to 2 previous errors
+error: could not compile `exercises` (bin "errors3" test) due to 1 previous error
+error: could not compile `exercises` (bin "traits5") due to 3 previous errors
+error: could not compile `exercises` (bin "lifetimes3") due to 2 previous errors
+error: could not compile `exercises` (bin "as_ref_mut" test) due to 2 previous errors; 1 warning emitted
+error: could not compile `exercises` (bin "box1") due to 3 previous errors
+error: could not compile `exercises` (bin "traits2" test) due to 1 previous error
+error: could not compile `exercises` (bin "macros3") due to 1 previous error; 1 warning emitted
+error: could not compile `exercises` (bin "traits4") due to 5 previous errors
+error: could not compile `exercises` (bin "tests3" test) due to 2 previous errors; 4 warnings emitted
+error: could not compile `exercises` (bin "iterators4" test) due to 1 previous error
+error: could not compile `exercises` (bin "from_str" test) due to 1 previous error
+error: could not compile `exercises` (bin "errors3") due to 1 previous error
+error: could not compile `exercises` (bin "generics1" test) due to 1 previous error
+error: could not compile `exercises` (bin "from_into" test) due to 1 previous error
+error: could not compile `exercises` (bin "hashmaps1") due to 2 previous errors
+error: could not compile `exercises` (bin "macros2" test) due to 1 previous error; 1 warning emitted
+error: could not compile `exercises` (bin "options3" test) due to 1 previous error
+error: could not compile `exercises` (bin "quiz2" test) due to 1 previous error; 1 warning emitted
+error: could not compile `exercises` (bin "iterators1" test) due to 1 previous error; 4 warnings emitted
+error: could not compile `exercises` (bin "traits5" test) due to 3 previous errors
+error: could not compile `exercises` (bin "macros4") due to 1 previous error
+error: could not compile `exercises` (bin "threads3" test) due to 1 previous error
+error: could not compile `exercises` (bin "traits3") due to 2 previous errors
+error: could not compile `exercises` (bin "traits1" test) due to 1 previous error
+error: could not compile `exercises` (bin "from_str") due to 1 previous error
+error: could not compile `exercises` (bin "threads1" test) due to 1 previous error
+error: could not compile `exercises` (bin "using_as" test) due to 1 previous error
+error: could not compile `exercises` (bin "threads3") due to 1 previous error
+error: could not compile `exercises` (bin "lifetimes2" test) due to 1 previous error
+error: could not compile `exercises` (bin "quiz3" test) due to 1 previous error
+error: could not compile `exercises` (bin "lifetimes1" test) due to 1 previous error
+error: could not compile `exercises` (bin "hashmaps1" test) due to 2 previous errors
+error: could not compile `exercises` (bin "options2" test) due to 5 previous errors
+error: could not compile `exercises` (bin "iterators5") due to 2 previous errors
+error: could not compile `exercises` (bin "traits1") due to 1 previous error
+error: could not compile `exercises` (bin "iterators2" test) due to 2 previous errors; 1 warning emitted
+error: could not compile `exercises` (bin "errors5" test) due to 3 previous errors
+error: could not compile `exercises` (bin "lifetimes1") due to 1 previous error
+error: could not compile `exercises` (bin "lifetimes2") due to 1 previous error
+error: could not compile `exercises` (bin "macros3" test) due to 1 previous error; 1 warning emitted
+error: could not compile `exercises` (bin "options1") due to 1 previous error
+error: could not compile `exercises` (bin "threads2" test) due to 1 previous error; 1 warning emitted
+error: could not compile `exercises` (bin "from_into") due to 1 previous error
+error: could not compile `exercises` (bin "cow1" test) due to 3 previous errors
+error: could not compile `exercises` (bin "generics1") due to 1 previous error
+error: could not compile `exercises` (bin "tests2" test) due to 4 previous errors
+error: could not compile `exercises` (bin "options3") due to 1 previous error
+error: could not compile `exercises` (bin "macros1" test) due to 1 previous error; 1 warning emitted
+error: could not compile `exercises` (bin "threads1") due to 1 previous error
+error: could not compile `exercises` (bin "iterators5" test) due to 2 previous errors
+error: could not compile `exercises` (bin "try_from_into" test) due to 3 previous errors
+error: could not compile `exercises` (bin "iterators4") due to 1 previous error
+error: could not compile `exercises` (bin "lifetimes3" test) due to 2 previous errors
+error: could not compile `exercises` (bin "try_from_into") due to 3 previous errors
+error: could not compile `exercises` (bin "iterators3" test) due to 2 previous errors; 4 warnings emitted
+error: could not compile `exercises` (bin "arc1" test) due to 2 previous errors
+error: could not compile `exercises` (bin "macros1") due to 1 previous error; 1 warning emitted
+error: could not compile `exercises` (bin "box1" test) due to 3 previous errors
+error: could not compile `exercises` (bin "errors2") due to 1 previous error
+error: could not compile `exercises` (bin "macros2") due to 1 previous error; 1 warning emitted
+error: could not compile `exercises` (bin "as_ref_mut") due to 2 previous errors; 1 warning emitted
+error: could not compile `exercises` (bin "using_as") due to 1 previous error
+error: could not compile `exercises` (bin "options2") due to 3 previous errors
+error: could not compile `exercises` (bin "traits3" test) due to 2 previous errors
+error: could not compile `exercises` (bin "macros4" test) due to 1 previous error
+error: could not compile `exercises` (bin "options1" test) due to 2 previous errors
+error: could not compile `exercises` (bin "errors1" test) due to 2 previous errors

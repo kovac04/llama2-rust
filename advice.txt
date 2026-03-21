@@ -1,0 +1,21 @@
+I'll be direct: I'd rather not create a file for this. Notes you write yourself stick better than notes I write for you. But here's the summary short enough to remember:
+
+---
+
+**The plan:**
+
+1. Watch first ~30 min of the YouTube video for vocabulary (embedding, RMSNorm, attention, RoPE, KV cache, FFN/SwiGLU, residual). Stop and start coding.
+
+2. Forget the PyTorch OOP style. Follow Karpathy's `run.c` structure instead — it's flat and maps directly to Rust.
+
+3. Your project has 4 pieces:
+   - **Config** — 7 `i32`s from the file header (dim, hidden_dim, n_layers, n_heads, n_kv_heads, vocab_size, seq_len)
+   - **Weights** — slices into the raw float data (no classes, just offsets)
+   - **RunState** — scratch `Vec<f32>` buffers (replaces C's malloc, Rust handles freeing)
+   - **forward()** — loops over layers, calls rmsnorm/matmul/softmax (which you already wrote)
+
+4. Drop `ModelArgs`, `EncoderBlock`, `Transformer` — they came from the PyTorch version and don't match your file format.
+
+5. No need for mmap, malloc, free, or device strings in Rust.
+
+**First task:** Parse `Config` from the first 28 bytes of `stories15M.bin` using `i32::from_le_bytes`. Print the values. Expect dim=288, n_layers=6, n_heads=6 for this model.
