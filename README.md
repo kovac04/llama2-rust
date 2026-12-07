@@ -1,4 +1,4 @@
-# llama2.rs
+# llama2-rust
 
 **Run a small Llama 2-style language model on a CPU with Rust.**
 
