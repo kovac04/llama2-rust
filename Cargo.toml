@@ -2,13 +2,6 @@
 name = "llama2-rust"
 version = "0.1.0"
 edition = "2024"
-
-[dependencies]
-
-[[bin]]
-name = "llama2-rust"
-path = "main.rs"
-
-
-[profile.dev]
-opt-level = 0
+rust-version = "1.85"
+description = "A minimal CPU inference engine for Llama 2-style models"
+repository = "https://github.com/kovac04/llama2.rs"
